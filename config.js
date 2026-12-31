@@ -5,9 +5,10 @@
     messages: [
       'Happy New Year 2027',
       'Nguyễn Mai',
-      'Nhiều niềm vui và hạnh phúc',
-      'Cảm ơn vì em đã đến',
-      'Yêu thương và quan tâm anh',
+      'Cảm ơn em đã bên anh',
+      'Con yêu ơi',
+      'Bố mẹ đang đợi con',
+      'Cả nhà mình bình an nhé',
       '♥Chúc Mừng Năm Mới♥' // the last one stays on screen
     ],
     rotateText: 'Vui lòng xoay ngang thiết bị của bạn',
