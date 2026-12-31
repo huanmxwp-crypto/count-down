@@ -101,6 +101,11 @@
   hint.style.color = config.colors.text;
   document.getElementById('rotate-text').textContent = config.rotateText;
   window.addEventListener('resize', onResize);
+  // Browsers only allow full screen after a tap. iPhone Safari does not offer it at all.
+  document.addEventListener('click', function () {
+    var root = document.documentElement;
+    if (root.requestFullscreen && !document.fullscreenElement) root.requestFullscreen().catch(function () {});
+  });
   resize();
   restart();
   lastFrame = performance.now();

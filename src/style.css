@@ -1,5 +1,12 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 100%; height: 100%; overflow: hidden; background: #000; }
+/* iPhone Safari has no full screen for pages: let a swipe up shrink its bars. The canvas stays put. */
+@media (hover: none) and (pointer: coarse) and (display-mode: browser) {
+  html, body { height: auto; overflow: visible; }
+  body { min-height: 160vh; min-height: 160lvh; }
+  html { scrollbar-width: none; }
+  html::-webkit-scrollbar { display: none; }
+}
 #stage { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
 #rotate-hint {
   position: fixed; inset: 0; display: flex; flex-direction: column;
