@@ -4,6 +4,7 @@
     countFrom: 3, // counts countFrom -> 1, then shows the messages
     messages: [
       'Happy New Year 2027',
+      'Nguyễn Mai',
       'Nhiều niềm vui và hạnh phúc',
       'Cảm ơn vì em đã đến',
       'Yêu thương và quan tâm anh',
