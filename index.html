@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Count down</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div id="rotate-hint" hidden>
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="35" y="22" width="30" height="56" rx="4"/>
+      <path d="M45 26h10M50 72h.1"/>
+      <path d="M22 84C1 65 1 35 17 18M9 18h8v8"/>
+      <path d="M78 16c21 19 21 49 5 66M91 82h-8v-8"/>
+    </svg>
+    <p id="rotate-text"></p>
+  </div>
+  <p id="live" class="sr-only" aria-live="polite"></p>
+  <script src="config.js"></script>
+  <script src="src/timeline.js"></script>
+  <script src="src/dots.js"></script>
+  <script src="src/fireworks.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

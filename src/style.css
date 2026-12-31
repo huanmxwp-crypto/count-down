@@ -1,0 +1,12 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #000; }
+#stage { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#rotate-hint {
+  position: fixed; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 36px; padding: 16px;
+  font: 18px/1.5 system-ui, Arial, sans-serif; text-align: center; color: #fff;
+}
+#rotate-hint[hidden] { display: none; }
+#rotate-hint svg { width: 110px; height: 110px; animation: spin 2s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
