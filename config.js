@@ -3,13 +3,18 @@
   var config = {
     countFrom: 3, // counts countFrom -> 1, then shows the messages
     messages: [
-      'Happy New Year 2027',
-      'Nguyễn Mai',
-      'Cảm ơn em đã bên anh',
-      'Con yêu ơi',
-      'Bố mẹ đang đợi con',
-      'Cả nhà mình bình an nhé',
-      '♥Chúc Mừng Năm Mới♥' // the last one stays on screen
+      'Happy New Year 2027! ♥',
+      'Mong một năm mới mọi điều tốt đẹp',
+      'sẽ đến với gia đình mình,',
+      'luôn ngập tràn niềm vui, tiếng cười',
+      'và những kỷ niệm đẹp.',
+      'Chúc vợ yêu luôn mạnh khỏe, vui vẻ',
+      'và có thật nhiều năng lượng tích cực.',
+      'Mong em bé của chúng ta',
+      'sẽ chào đời bình an, khỏe mạnh,',
+      'mẹ tròn con vuông.',
+      'Chúc mừng năm mới hai mẹ con!',
+      'Yêu cả nhà mình! ♥' // the last one stays on screen
     ],
     rotateText: 'Vui lòng xoay ngang thiết bị của bạn',
     // Portrait phones: seconds before playing anyway. null = wait until rotated.
